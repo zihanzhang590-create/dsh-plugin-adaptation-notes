@@ -1,0 +1,10 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.swp
+
+# Local backup and runtime files
+backup-*/
+*.bak
+*.log
+.credentials.yaml
